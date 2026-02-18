@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { supabase } from "./supabaseClient";
+import { Link } from 'react-router-dom';
 
 export default function PubstumbleSplash() {
   const [email, setEmail] = useState("");
@@ -295,7 +296,7 @@ export default function PubstumbleSplash() {
         {/* NAV */}
         <nav className="ps-nav">
           <div className="ps-logo">pub<span>stumble</span></div>
-          <a href="#" className="ps-nav-link">Sign in</a>
+          <Link to="/signin" className="ps-nav-link">Sign in</Link>
         </nav>
 
         {/* HERO */}

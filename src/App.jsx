@@ -1,10 +1,16 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import { Routes, Route } from 'react-router-dom'
 import SplashPage from './SplashPage'
+import SignUp from './SignUp'
+import SignIn from './SignIn'
 
 function App() {
-  return <SplashPage />
+  return (
+    <Routes>
+      <Route path="/" element={<SplashPage />} />
+      <Route path="/signup" element={<SignUp />} />
+      <Route path="/signin" element={<SignIn />} />
+    </Routes>
+  )
 }
 
 export default App
